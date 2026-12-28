@@ -230,7 +230,7 @@ fn report(checks: &[(String, bool, String)]) -> anyhow::Result<()> {
 /// One GetAsset call, driven to completion by spinning the node (no executor).
 fn call(node: &mut r2r::Node, client: &r2r::ClientUntyped, req: Value) -> Result<Value, String> {
     let fut = client.request(req).map_err(|e| e.to_string())?;
-    let mut fut = Box::pin(fut);
+    let mut fut = std::pin::pin!(fut);
     let waker = noop_waker();
     let mut cx = Context::from_waker(&waker);
     let start = Instant::now();
