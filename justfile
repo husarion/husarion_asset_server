@@ -31,7 +31,7 @@ builder:
     #!/usr/bin/env bash
     set -euo pipefail
     docker build --platform linux/amd64 -t {{builder_image}} - <<'DOCKERFILE'
-    FROM husarion/ros:jazzy-ros-core-20261128@sha256:1770b75142a8e996e1bb54e02bfae12e0a22cda7f734248f441adbb2b61272bd
+    FROM husarion/ros:jazzy-ros-core-20261228@sha256:ee9f52a568f6222615ebbdd769943247b8e697a941d2712ca5b463d20b3dcac3
     RUN apt-get update && apt-get install -y --no-install-recommends \
             build-essential curl clang libclang-dev git \
             python3-colcon-common-extensions python3-pip \

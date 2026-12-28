@@ -16,7 +16,7 @@
 # combine). So this one image resolves package:// for any robot once its
 # descriptions are added, independent of the driver version.
 
-ARG ROS_BASE=husarion/ros:jazzy-ros-core-20261128@sha256:1770b75142a8e996e1bb54e02bfae12e0a22cda7f734248f441adbb2b61272bd
+ARG ROS_BASE=husarion/ros:jazzy-ros-core-20261228@sha256:ee9f52a568f6222615ebbdd769943247b8e697a941d2712ca5b463d20b3dcac3
 
 # ---- build: SAME baseline as the runtime (ros-core) + build tooling -----------
 # INVARIANT: build and runtime must expose the SAME rosidl package set. r2r binds
